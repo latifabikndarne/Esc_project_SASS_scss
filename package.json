@@ -4,11 +4,21 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "compile-sass": "sass--no-source-map src/main.scss output.css ",
+    "watch-sass": " sass--watch--no-source-map src/main.scss output.css"
   },
   "author": "",
   "license": "ISC",
   "dependencies": {
     "sass": "^1.93.2"
-  }
+  },
+  "devDependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/latifabikndarne/Esc_project_SASS_scss.git"
+  },
+  "bugs": {
+    "url": "https://github.com/latifabikndarne/Esc_project_SASS_scss/issues"
+  },
+  "homepage": "https://github.com/latifabikndarne/Esc_project_SASS_scss#readme"
 }
